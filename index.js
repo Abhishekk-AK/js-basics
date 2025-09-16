@@ -73,19 +73,3 @@ console.log(2|3); //3
 //operator precedence --> bracket strategy
 
 
-
-
-
-//object
-let rect = {
-    //properties
-    length:3,
-    breadth:5,
-
-    //method
-    draw: function() {
-        console.log('drawing rectangle');
-    }
-};
-
-
